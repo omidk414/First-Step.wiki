@@ -1,4 +1,4 @@
-![First-Step logo](/assets/images/tux.png)
+![First-Step logo](/assets/images/First-Step.png)
 
 
 
