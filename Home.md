@@ -1,6 +1,4 @@
-![First-Step logo](/assets/images/First-Step.png)
-
-
+[[https://github.com/omidk414/First-Step/blob/master/First-Step.png|alt=octocat]]
 
 1. [What is First-Step?](https://github.com/omidk414/First-Step/wiki/Business-Plan)
 2. [a](link...)
