@@ -1,6 +1,6 @@
 ## History of First-Step
 
-We are a education technology company. Our purpose is to provide accessibility, quality, and interactive educational tools online. Our focus is giving back to the disadvantaged communities by providing learning accessibilities that they can’t access locally, unlike the middle/upper class, that can pay for these services. More initiatives towards those that are low income. Providing practical and quality learning services to all consumers     
+We are a education technology company. Our purpose is to provide accessibility, quality, and interactive educational tools online. Our focus is giving back to the disadvantaged communities by providing learning accessibilities that they can’t access locally, unlike the middle/upper class, that can pay for these services. More initiatives towards those that are low income. Providing practical and quality learning services to all consumers.      
 
 ## What is First-Step For?
 
@@ -13,3 +13,5 @@ Unlike many of our competitors that provide online lessons for free. What is lac
 ## How Can The Startup Have An Impact?
 
 ## What Engages Our Passions?
+
+Calculus Class, Qpi Education Internship Experience, engaging teaching methods (hand gestures, or emphasizing certain parts) 
