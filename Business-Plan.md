@@ -8,7 +8,7 @@ We provide an online learning service that has teachers and tutors to help our c
 
 ##  What Problem Does First-Step Solve?
 
-Unlike many of our competitors that provide online lessons for free. What is lacking is the multiple lesson approach where a single problem has multiple ways to solve instead of the fastest or easiest method. We also have 
+Unlike many of our competitors that provide online lessons for free. What is lacking is the multiple lesson approach where a single problem has multiple ways to be solved by instead of the fastest or easiest method.  
 
 ## How Can The Startup Have An Impact?
 
