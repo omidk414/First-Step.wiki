@@ -1,1 +1,1 @@
-f
+We are a educational technology company. Our purpose 
