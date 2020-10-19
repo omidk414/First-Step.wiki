@@ -1,4 +1,4 @@
-# <center>[[https://github.com/omidk414/First-Step/blob/master/First-Step.png|alt=octocat]]</center>
+<div align="center">[[https://github.com/omidk414/First-Step/blob/master/First-Step.png|alt=octocat]]</div>
 
 1. [What is First-Step?](https://github.com/omidk414/First-Step/wiki/Business-Plan)
 2. [Cultural Policy](https://github.com/omidk414/First-Step/wiki/Cultural-Policy)
