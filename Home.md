@@ -4,3 +4,4 @@
 2. [Cultural Policy](https://github.com/omidk414/First-Step/wiki/Cultural-Policy)
 3. [Ethics Policy](https://github.com/omidk414/First-Step/wiki/Ethics-Policy)
 4. [Experimentation & Priorities](https://github.com/omidk414/First-Step/wiki/Experimentation-&-Priorities)
+5. [Meet The Members](https://github.com/omidk414/First-Step/wiki/Meet-the-Members)
