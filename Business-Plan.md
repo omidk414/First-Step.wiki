@@ -4,7 +4,10 @@ We are an education technology company. Our purpose is to provide an accessible,
 
 ## What is First-Step For?
 
-First-Step is for educators wanting to make a difference in their community and share their knowledge with others on our platform. // More to be added 
+First-Step is for educators wanting to make a difference in their community and share their knowledge with others on our platform.
+We want to make our product accessible to everyone.
+We want our product to compliment what is being taught in class.
+We want our product to enable fun in the process of learning.
 
 ##  What Problem Does First-Step Solve?
 
