@@ -1,6 +1,6 @@
-<div align="center">[[https://github.com/omidk414/First-Step/blob/master/First-Step.png|alt=octocat]]</div>
+<div align="center">[[https://github.com/omidk414/First-Step/blob/master/First-Step.png|alt=octocat]]
 
-## “Every fresh start takes a first step.”
+## “Every fresh start takes a first step.”</div>
 
 
 1. [What is First-Step?](https://github.com/omidk414/First-Step/wiki/Business-Plan)
