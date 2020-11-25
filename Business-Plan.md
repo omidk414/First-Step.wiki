@@ -21,3 +21,7 @@ The impact this startup will have is taking the "first step" into an accessible 
 ## What Engages Our Passions?
 
 The idea of our education technology service came from our experiences in high school and internships. In high school, it was difficult to learn key concepts in English and Math. The difficulty came from understanding when and where to use semicolons or to utilize formulas on geometric shapes that are described in confusing detail. However, we were fortunate to come across instructors that made learning possible for us. Additionally, our internships also factor into the birth of our idea. Romano’s internship with Qpi Education laid the foundation for what is to become First-Step. His job was to create kits for elementary and high school students that educated them on how to use Raspberry Pis and program a car. The interactivity of the materials is what helped to inspire Romano to establish this company.
+
+## External opportunities:
+
+Californian Department of Education: Funding for providing seamless and quality of Education is with we strive for; therefore, we in partnership with the Department of Education would like to keep a goal of providing assistance to charter 1 schools and any Educational institutions that have received less than favorable state testing scores. 
