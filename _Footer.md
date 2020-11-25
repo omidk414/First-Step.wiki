@@ -1,1 +1,1 @@
-Home | About | Project | Setup Guide | Technical Docs | Copyright © 2020-2020 First-Step. Documentation terms of use.
+[Home](https://github.com/omidk414/First-Step/wiki) | About | Project | Setup Guide | Technical Docs | Copyright © 2020-2020 First-Step. Documentation terms of use.
