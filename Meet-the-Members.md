@@ -1,7 +1,9 @@
 | Romano |
 |--------|
 |  image |
-|        |
+|    Romano is the CEO of First Step. Prior to founding First Step, he served as an intern at Qpi Education and participated in competitions such as Discover Engineering and Social Innovation Camp involving proactive communication, forward-thinking planning, and public speaking. As a California native, he volunteered for the Alameda County Science and Engineering Fair and assisted with preparations for the end of the fair. In addition to teaching preschoolers in his hometown of Richmond about the importance of finances. Bachelor of Science in Computer Science and minor in Philosophy.    
+
+    |
 
 
 | Romano |
