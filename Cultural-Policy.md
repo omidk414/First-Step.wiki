@@ -1,10 +1,10 @@
 ## Core Values
 
-Customer Commitment: We make sure that our product is accessible to all and ensure that it meets the customers needs. We at First Step want to be thought of as an honest, reliable and ethical company. Our commitment and passion of the material provided to the customers always comes first.  
+**Customer Commitment:** We make sure that our product is accessible to all and ensure that it meets the customers needs. We at First Step want to be thought of as an honest, reliable and ethical company. Our commitment and passion of the material provided to the customers always comes first.  
 
-Altruism: It is our responsibility to donate our time towards disadvantaged communities.
+**Altruism:** It is our responsibility to donate our time towards disadvantaged communities.
 
-Integrity: We say what we mean and mean what we say. 
+**Integrity:** We say what we mean and mean what we say. 
 
 ## **Our Motivation to Strive for a Better Future**  
 
