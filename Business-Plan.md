@@ -7,7 +7,6 @@ First-Step is for...
 
 Educators wanting to make a difference in their community and share their knowledge with others on our platform.
 Complimenting and facilitating what is being taught in class.
-
 Enabling fun in the process of learning.
 
 ##  What Problem Does First-Step Solve?
