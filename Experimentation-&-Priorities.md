@@ -1,1 +1,5 @@
-f
+## Strategy 
+
+## Experimentation 
+
+## Priorities 
