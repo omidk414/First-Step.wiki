@@ -1,6 +1,6 @@
 ## Core Items
 
-1. **Responsibility**: Committed to providing the highest quality services to our customers and using the investments gained from shareholders properly. Strive to achieve high quality in both the processes and products of professional work.
+1. *Responsibility*: Committed to providing the highest quality services to our customers and using the investments gained from shareholders properly. Strive to achieve high quality in both the processes and products of professional work.
 2. **Commitment**: We will strive to do our best in supporting you 100% whenever there seems to be a problem with your services.
 3. **Transparency**: Whatever information goes on within our company such as decisions and movements goes out to the consumers as well to keep in touch of what changes our services are going through. 
 4. **Inclusivity**: Offer equal opportunities to all. 
