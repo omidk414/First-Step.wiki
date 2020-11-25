@@ -1,1 +1,1 @@
-Home | About | Project | Setup Guide | Technical Docs | Copyright © 2012-2020 Snowplow Analytics Ltd. Documentation terms of use.
+Home | About | Project | Setup Guide | Technical Docs | Copyright © 2020-2020 First-Step. Documentation terms of use.
