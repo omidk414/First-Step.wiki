@@ -7,6 +7,7 @@ First-Step is for...
 
 Educators wanting to make a difference in their community and share their knowledge with others on our platform.
 Complimenting and facilitating what is being taught in class.
+
 Enabling fun in the process of learning.
 
 ##  What Problem Does First-Step Solve?
@@ -16,7 +17,7 @@ We want to make sure that these lessons in English and beyond will be embedded i
 
 ## How Can The Startup Have An Impact?
 
-The impact this startup will have is taking the "first step" into an accessible online English learning environment. With our hands-on learning, users will be able to experiment with grammar and pronunciation by breaking words and sentences apart. By doing so, we can provide the world an answer to the global illiteracy pandemic.  
+The impact this startup will have is taking the "first step" into an accessible online English learning environment. With our hands-on learning, users will be able to experiment with grammar and pronunciation by breaking words and sentences apart. By doing so, we can provide the world an answer to the global illiteracy epidemic.  
 
 ## What Engages Our Passions?
 
