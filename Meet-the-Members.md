@@ -12,7 +12,7 @@ Examples: Qpi Education Intern, Discover Engineering, JA Social Innovation Camp|
 |  image |
 |    Amir is a Public Relations Officer of First Step, he was formerly employed as an Intern at the Alameda County Sheriff dept as a Server Engineer. Taking on projects and focusing them on with other team members he has built Communication servers for the Department.
 Position: Public Relations Officer (PRO)
-Strength: Empathetic, Critical Thinker, Team player, Emotional Intelligence
+Strengths: Empathetic, Critical Thinker, Team player, Emotional Intelligence
 Examples: Alameda County Sheriff Dept. IT Intern,      |
 
 
