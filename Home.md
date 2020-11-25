@@ -2,6 +2,13 @@
 
 ## _“Every fresh start takes a first step.”_</div>
 
+## Quick Navigations
+| About First-Step  | Cultural Policy  | Ethics Policy  | Experimentation & Priorities  | Meet The Members  |
+|---|---|---|---|---|
+|   |   |   |   |   |
+|   |   |   |   |   |
+|   |   |   |   |   |
+
 
 1. [What is First-Step?](https://github.com/omidk414/First-Step/wiki/Business-Plan)
 2. [Cultural Policy](https://github.com/omidk414/First-Step/wiki/Cultural-Policy)
