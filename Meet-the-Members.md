@@ -19,7 +19,7 @@ Examples: Alameda County Sheriff Dept. IT Intern,      |
 | Omid |
 |--------|
 |  image |
-|     Omid Khan is a Chief Financial Officer (CFO) of First Step. Before joining First Step, he worked as a Rotary Technician at a small company working his way through by asking the IT department whether they could take him as an Telemetry and Analytics Intern. As a Bangladeshi American native, he worked with the Bay Area Bangladesh Association (BABA) by helping organize the venue, inform the youth about life in America, and how to integrate their culture with the culture here. Having a construction and electrical certification, Omid volunteered to build a storage room for his High School Sports teams at Fremont. 
-Position: Project Manager
+|     Omid Khan is the CFO of First Step. Before joining First Step, he worked as a Rotary Technician at a small company working his way through by asking the IT department whether they could take him as an Telemetry and Analytics Intern. As a Bangladeshi American native, he worked with the Bay Area Bangladesh Association (BABA) by helping organize the venue, inform the youth about life in America, and how to integrate their culture with the culture here. Having a construction and electrical certification, Omid volunteered to build a storage room for his High School Sports teams at Fremont. 
+Position: Chief Financial Officer
 Strengths: Ethical, compassionate, detail oriented, adaptability, Reliable
 Examples: Telemetry and Analytics Software Engineer Intern, Coding Dojo Bootcamp, Rotary Technician   |
