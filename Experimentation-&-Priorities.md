@@ -11,8 +11,8 @@ We used a case study called "Khan Academy: Scaling and simplifying", which liste
 ## Experimentation 
 
 ## Priorities 
-* Experiment: Have an Educated Student learn a subject from a certified tutor. To test the Student’s knowledge of the subject the Student will attempt to teach others learning the subject in order to advance the course. Would a Student who has learned the subject be able to teach other students with the same efficiency of the Tutor or more, to verify his/her knowledge of the subject?
+* Experiment: 
 
-* Hypothesis: Students would be less efficient than the tutor, but have more relatability with the students to help others understand the subject.
+* Hypothesis: 
 
-* Reason for Hypothesis: Since every student has different ways of learning there could be possibilities where students have different understandings of the same subject. Since a Certified tutor unlike a student has not only the understanding of the subject, but has experience on ways of teaching towards other students.
+* Reason for Hypothesis: 
