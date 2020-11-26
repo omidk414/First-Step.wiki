@@ -18,13 +18,13 @@
 
 | Dr. Cynthia Glover Woods |
 |---|
-|   |
+| ![](https://github.com/omidk414/First-Step/blob/master/cynthiawoods.png) |
 |   |
 |   |
 
 | Amy Tong |
 |---|
-|   |
+| ![](https://github.com/omidk414/First-Step/blob/master/AmyTong.png) |
 |   |
 |   |
 
