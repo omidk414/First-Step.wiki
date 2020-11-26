@@ -14,7 +14,7 @@
     + Tong has experience in modernization of IT server development, as well as having an understanding for expansion due to her previous experience in working with state-wide infrastructure, plus her additional expertise in Cybersecurity and cloud networks would also give the company an added benefit. 
 
 3. Mary C. Waters: a PVK Professor of Arts and Sciences and the John L. Loeb Professor of Sociology at Harvard University. Her work has focused on the integration of immigrants and their children; the transition to adulthood for the children of immigrants; intergroup relations; the measurement and meaning of racial and ethnic identity; and the social, demographic, and psychological impact of natural disasters.
-    + Waters has an understanding of not only immigrant children, but also having them being incorporated within school helps us with our research goals of making a user interface easy and accessible to any user in need. Also we plan to reach out to further people in different countries and regions, so she would help us in a better understanding with them.
+    + Waters has an understanding of not only immigrant children, but also having them being incorporated within school helps us with our research goals of making a user interface easy and accessible to any user in need. Also we plan to reach out to further people in different countries and regions, so she would help us in a better understanding with them. With this information, our product will fulfil the needs of those emigrating to the U.S in order to help them adjust to the culture.
 
 | Dr. Cynthia Glover Woods |
 |---|
