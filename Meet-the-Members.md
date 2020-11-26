@@ -1,6 +1,6 @@
 | Romano |
 |--------|
-|  image |
+|  <div align="center">image |
 |    Romano is the CEO of First Step. Prior to founding First Step, he served as an intern at Qpi Education and participated in competitions such as Discover Engineering and Social Innovation Camp involving proactive communication, forward-thinking planning, and public speaking. As a California native, he volunteered for the Alameda County Science and Engineering Fair and assisted with preparations for the end of the fair. In addition to teaching preschoolers in his hometown of Richmond about the importance of finances. Bachelor of Science in Computer Science and minor in Philosophy.
 Position: Chief Executive Officer
 Strengths: Organized, Punctual, Forward-thinking
@@ -18,7 +18,7 @@ Examples: Alameda County Sheriff Dept. IT Intern,      |
 
 | Omid |
 |--------|
-|  image |
+|  <div align="center">image |
 |     Omid Khan is the CFO of First Step. Before joining First Step, he worked as a Rotary Technician at a small company working his way through by asking the IT department whether they could take him in as an Telemetry and Analytics Intern. As a Bangladeshi American native, he worked with the Bay Area Bangladesh Association (BABA) by helping organize the venue, inform the youth about life in America, and how to integrate their culture with the culture here. Bachelor of Science in Computer Science. 
 Position: Chief Financial Officer
 Strengths: Ethical, Compassionate, Detail Oriented, Adaptable, Logical Thinker
