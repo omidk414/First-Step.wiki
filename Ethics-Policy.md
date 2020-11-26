@@ -30,6 +30,6 @@
 
 | Mary C. Waters |
 |---|
-|   |
+| ![](https://github.com/omidk414/First-Step/blob/master/cwaters.png) |
 |   |
 |   |
