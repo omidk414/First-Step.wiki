@@ -18,7 +18,7 @@ Examples: Alameda County Sheriff Dept. IT Intern,      |
 
 | Omid |
 |--------|
-|  <div align="center">image |
+|  <div align="center">![](https://github.com/omidk414/First-Step/blob/master/omid.png)|
 |     Omid Khan is the CFO of First Step. Before joining First Step, he worked as a Rotary Technician at a small company working his way through by asking the IT department whether they could take him in as an Telemetry and Analytics Intern. As a Bangladeshi American native, he worked with the Bay Area Bangladesh Association (BABA) by helping organize the venue, inform the youth about life in America, and how to integrate their culture with the culture here. Bachelor of Science in Computer Science. 
 Position: Chief Financial Officer
 Strengths: Ethical, Compassionate, Detail Oriented, Adaptable, Logical Thinker
