@@ -11,7 +11,7 @@ Enabling fun in the process of learning.
 
 ##  What Problem Does First-Step Solve?
 
-Our mission at First-Step is solving the scarcity of online English learning material and to that extent qualitative educational learning tools that not only supplement learning but help students better engage with the material through experimentation. 
+Our mission at First-Step is solving the scarcity of online English learning material. By providing qualitative educational learning tools, we encourage students to directly engage with the material they are learning in class. 
 We want to make sure that these lessons in English and beyond will be embedded in our learners so that they can teach what they have learned onto someone else with confidence.
 
 ## How Can The Startup Have An Impact?
