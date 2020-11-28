@@ -4,8 +4,11 @@
 3. Grammar test with different method of scoring.
 
 ## Tools  
-* We would use our experimental videos that offer an interactive game which would require the user to form words using animations, and when they answered a question correctly, a message would display that would praise the user on answering correctly. For our games, we would create senarios where the user would have to choose a word that would fit the theme such as "A princess lives in a "blank".", where the user would click on three options such as castle, kastle, or castel. We would use positive feedback if the user answered incorrectly to not discourage them, and explain the correct solution. We would then proctor practice exams on the topics of the videos to test how the quality of our material is to our users.
+* Experiment #1: We would use our experimental videos that offer an interactive game which would require the user to form words using animations, and when they answered a question correctly, a message would display that would praise the user on answering correctly. For our games, we would create senarios where the user would have to choose a word that would fit the theme such as "A princess lives in a "blank".", where the user would click on three options such as castle, kastle, or castel. We would use positive feedback if the user answered incorrectly to not discourage them, and explain the correct solution.
 
+* Experiment #2: Users would choose different learning themes such as medieval, scifi or fantasy, and we would create a game thats has the user play as a character in that setting. They would follow certain paths or complete certain quests that require the users to form sentences or type out phrases that would fit in with the theme. They are rewarded with points that allow them to progress and customize their characters which would keep them engaged and allow them to practice longer while having fun.
+
+* Experiment #3: 
 ## Potential Customers
 * Have non-English speakers try out our videos and activities. The users will test out our videos, listen to spoken English, and do English lessons online. Our goal is to have our users use the knowledge they gained to teach others without the program. We would also advertise to families who are homeschooling that would want extra practice for their children. We would offer our program as a trial to select users and offer them the option to upgrade to a monthly plan if they like what we have to offer. 
 ## Priorities 
