@@ -32,7 +32,7 @@ Desmos & Wolfram: In our endeavor for limitless learning in a collaboration and 
 Our goals for the next 3 to 5 years are:
 1. Deciding on Gamification vs Games-based Learning as our approach to learning.
 2. If the best way to learn English would be Language Acquisition vs Language Learning.
-3. Addressing Proper Grammar
+3. Addressing the approach to teaching Grammar
 
 We will measure the success of our product by:
 1. Having an active student base (approx. 50 users) a month.
