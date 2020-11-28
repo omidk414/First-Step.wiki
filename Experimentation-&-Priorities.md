@@ -7,7 +7,7 @@ Our goals for the next 3 to 5 years are:
 We used a case study called "Khan Academy: Scaling and simplifying", which listed the issues that our competitor, Khan Academy, faced when they were starting up.  
 
 ## Experimentation 
-1. a game about forming words and sentences that are grammatical versus the same game but displaying achievements when hitting certain goals and milestones
+1. A game about forming words and sentences that are grammatical versus the same game but displaying achievements when hitting certain goals and milestones
 2. Role play
 3. Grammar test with different method of scoring.
 
@@ -17,4 +17,5 @@ We used a case study called "Khan Academy: Scaling and simplifying", which liste
 ## Potential Customers
 * Have non-English speakers try out our videos and activities. The users will test out our videos, listen to spoken English, and do English lessons online. Our goal is to have our users use the knowledge they gained to teach others without the program. We would also advertise to families who are homeschooling that would want extra practice for their children. We would offer our program as a trial to select users and offer them the option to upgrade to a monthly plan if they like what we have to offer. 
 ## Priorities 
-The game would fit in with current themes that are viewed on tv or online that kids would find entertaining. We feel that it would be best to test our material with a practice test in order to understand whether our users are truly understanding what we have to offer. 
+The first experiment we will conduct is deciding on our learning approach. 
+The game would fit in with current themes that are viewed on TV or online that kids would find entertaining. We feel that it would be best to test our material with a practice test in order to understand whether our users are truly understanding what we have to offer. 
