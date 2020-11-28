@@ -1,6 +1,6 @@
 ## Experimentation 
-1. A game about forming words and sentences that are grammatical versus the same game but displaying achievements when hitting certain goals and milestones
-2. Role play
+1. Creating a game about forming words and sentences that are grammatical versus the same game but displaying achievements when hitting certain goals and milestones
+2. Incorporating role play into our lessons.
 3. Grammar test with different method of scoring.
 
 ## Tools  
