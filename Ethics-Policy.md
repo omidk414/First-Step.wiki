@@ -16,7 +16,7 @@
 | Amy Tong |
 |---|
 | <div align="center">![](https://github.com/omidk414/First-Step/blob/master/AmyTong.png)  |
-| Appointed as State CIO and CDT focused leadership have been instrumental in modernizing the State’s project delivery, technology procurement, Cloud Smart adoption, open data, workforce development pipeline and cybersecurity measures. |
+| Appointed as State CIO. CDT focused leadership have been instrumental in modernizing the State’s project delivery, technology procurement, Cloud Smart adoption, open data, workforce development pipeline and cybersecurity measures. |
 | Tong has experience in modernization of IT server development, as well as having an understanding for expansion due to her previous experience in working with state-wide infrastructure. Her expertise in Cybersecurity and cloud networks would also give the company an added benefit as we will be handling data collected from our users to improve their learning experience. As we have stated in our ethics policy, we ensure that our users' data will not be sold to third parties or used with malicious intent. The sole purpose of our data collection is to provide and develop educational content and materials that suit the needs of our users. As we continue to grow, we will uphold our promise of ensuring a qualitative product with the data we collect. |
 
 | Mary C. Waters |
