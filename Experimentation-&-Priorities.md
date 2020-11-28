@@ -13,8 +13,9 @@ EXPRESS in DETAIL how you can cheaply create prototype (does not have to be func
 3. Grammar test with different method of scoring.
 
 Tell what TOOLS can you use to create your experiments.
-
+We would use our experimental videos and proctor practice exams to test how the quality of our material is to our users.
 
 Tell how can you involve potential customers in your experiments.
+Have non-English speakers try out our videos and activities. We then check how well they score in a test created by us.
 
 ## Priorities 
