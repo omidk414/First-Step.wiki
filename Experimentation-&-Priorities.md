@@ -12,9 +12,9 @@ EXPRESS in DETAIL how you can cheaply create prototype (does not have to be func
 2. Role play
 3. Grammar test with different method of scoring.
 
-1. Tell what TOOLS can you use to create your experiments.
-We would use our experimental videos and then proctor practice exams on the topics of the videos to test how the quality of our material is to our users.
+Tell what TOOLS can you use to create your experiments.
+* We would use our experimental videos and then proctor practice exams on the topics of the videos to test how the quality of our material is to our users.
 
-2. Tell how can you involve potential customers in your experiments.
-Have non-English speakers try out our videos and activities. The users will test out our videos, listen to spoken English, and do English lessons online. Our goal is to have our users use the knowledge they gained to teach others without the program. We would also advertise to families who are homeschooling that would want extra practice for their children.
+Tell how can you involve potential customers in your experiments.
+* Have non-English speakers try out our videos and activities. The users will test out our videos, listen to spoken English, and do English lessons online. Our goal is to have our users use the knowledge they gained to teach others without the program. We would also advertise to families who are homeschooling that would want extra practice for their children.
 ## Priorities 
