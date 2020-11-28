@@ -27,3 +27,15 @@ California Department of Education: Funding for providing seamless and quality o
 English: As we know English is a Global language in the aspects of Business. We at First Step see this as not only an opportunity to help and assist users to not only learn the language to help with future opportunities, but sees this as another step to branch out to other users located across the world in the hopes of better communication within Foreign Business.
 
 Desmos & Wolfram: In our endeavor for limitless learning in a collaboration and support with Desmos & Wolfram we strive to expand on our Math subjects by providing a more dynamic and simulated environment for all users whichever problem or level they may encounter.
+
+## Strategy 
+Our goals for the next 3 to 5 years are:
+1. Deciding on Gamification vs Games-based Learning as our approach to learning.
+2. If the best way to learn English would be Language Acquisition vs Language Learning.
+3. Addressing Proper Grammar
+
+We will measure the success of our product by:
+1. Having an active student base (approx. 50 users) a month.
+2. Comprehensive test that shows that the student retained the information from the course and was able to pass a educational standard percentile for funding by the state.
+
+We used a case study called "Khan Academy: Scaling and simplifying", which listed the issues that our competitor, Khan Academy, faced when they were starting up.  
