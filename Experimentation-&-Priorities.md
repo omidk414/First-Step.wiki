@@ -1,15 +1,3 @@
-## Strategy 
-Our goals for the next 3 to 5 years are:
-1. Deciding on Gamification vs Games-based Learning as our approach to learning.
-2. If the best way to learn English would be Language Acquisition vs Language Learning.
-3. Addressing Proper Grammar
-
-We will measure the success of our product by:
-1. Having an active student base (approx. 50 users) a month.
-2. Comprehensive test that shows that the student retained the information from the course and was able to pass a educational standard percentile for funding by the state.
-
-We used a case study called "Khan Academy: Scaling and simplifying", which listed the issues that our competitor, Khan Academy, faced when they were starting up.  
-
 ## Experimentation 
 1. A game about forming words and sentences that are grammatical versus the same game but displaying achievements when hitting certain goals and milestones
 2. Role play
