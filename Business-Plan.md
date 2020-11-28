@@ -3,9 +3,7 @@
 We are an education technology company. Our purpose is to provide an accessible, qualitative, and online interactive educational experience that caters to all. Our focus is giving back to disadvantaged communities by providing students with the necessary skills they need to not only succeed in their classes but to sustain their academic career and beyond. 
 
 ## What is First-Step For?
-First-Step is for...
-
-Educators wanting to make a difference in their community and share their knowledge with others on our platform.
+First-Step is for educators wanting to make a difference in their community and share their knowledge with others on our platform.
 Complimenting and facilitating what is being taught in class.
 Enabling fun in the process of learning.
 
