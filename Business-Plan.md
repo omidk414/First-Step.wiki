@@ -3,14 +3,16 @@
 We are an education technology company. Our purpose is to provide an accessible, qualitative, and online interactive educational experience that caters to all. Our focus is giving back to disadvantaged communities by providing students with the necessary skills they need to not only succeed in their classes but to sustain their academic career and beyond. 
 
 ## What is First-Step For?
+
 First-Step is for educators wanting to make a difference in their community and share their knowledge with others on our platform.
 Complimenting and facilitating what is being taught in class.
 Enabling fun in the process of learning.
-
+Our service is an online video platform that is primarily used for learning. Our focus is on the English language at a beginners level. The primary video software we plan to use is OBS and have our videos stored onto a third-party cloud and database service such as Amazon Web Service. 
+  
 ##  What Problem Does First-Step Solve?
 
 Our mission at First-Step is solving the scarcity of online English learning material. By providing qualitative educational learning tools, we encourage students to directly engage with the material they are learning in class. 
-We want to make sure that these lessons in English and beyond will be embedded in our learners so they can teach what they have learned onto someone else with confidence.
+We want to make sure that these lessons in English and beyond will be embedded in our learners so they can teach what they have learned onto someone else with confidence. What differentiates us from our competitors such as Khan Academy, is that we are strictly focused on teaching English which is something they are currently working on but haven't perfected. 
 
 ## How Can The Startup Have An Impact?
 
