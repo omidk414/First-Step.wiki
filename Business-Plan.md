@@ -7,7 +7,7 @@ We are an education technology company. Our purpose is to provide an accessible,
 First-Step is for educators wanting to make a difference in their community and share their knowledge with others on our platform.
 Complimenting and facilitating what is being taught in class.
 Enabling fun in the process of learning.
-Our service is an online video platform that is primarily used for learning. Our focus is on the English language at a beginners level. The primary video software we plan to use is OBS and have our videos stored onto a third-party cloud and database service such as Amazon Web Service. 
+Our service is an online video platform that is primarily used for learning. Our focus is on the English language at a beginners level. 
   
 ##  What Problem Does First-Step Solve?
 
