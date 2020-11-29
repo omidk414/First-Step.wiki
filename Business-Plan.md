@@ -12,7 +12,7 @@ Our service is an online video platform that is primarily used for learning. Our
 ##  What Problem Does First-Step Solve?
 
 Our mission at First-Step is solving the scarcity of online English learning material. By providing qualitative educational learning tools, we encourage students to directly engage with the material they are learning in class. 
-We want to make sure that these lessons in English and beyond will be embedded in our learners so they can teach what they have learned onto someone else with confidence. What differentiates us from our competitors such as Khan Academy, is that we are strictly focused on teaching English which is something they are currently working on but haven't perfected. 
+We want to make sure that these lessons in English and beyond will be embedded in our learners so they can teach what they have learned onto someone else with confidence. What differentiates us from our competitors such as Khan Academy, is that we are strictly focused on teaching English which is something they are currently working on but haven't perfected. First-Step is a paid service, but we will ensure our customers that they receive the highest quality lessons we have to offer, and that our platform is simple to use and easily navigate through.  
 
 ## How Can The Startup Have An Impact?
 
