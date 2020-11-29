@@ -22,11 +22,11 @@ The idea of our education technology service came from our experiences in high s
 
 ## External opportunities
 
-California Department of Education: Funding for providing seamless and quality of Education is with we strive for; therefore, we in partnership with the Department of Education would like to keep a goal of providing assistance to charter 1 schools and any Educational institutions that have received less than favorable state testing scores. 
+[California Department of Education](https://www.cde.ca.gov/): Funding for providing seamless and quality of Education is with we strive for; therefore, we in partnership with the Department of Education would like to keep a goal of providing assistance to charter 1 schools and any Educational institutions that have received less than favorable state testing scores. 
 
 English: As we know English is a Global language in the aspects of Business. We at First Step see this as not only an opportunity to help and assist users to not only learn the language to help with future opportunities, but sees this as another step to branch out to other users located across the world in the hopes of better communication within Foreign Business.
 
-Desmos & Wolfram: In our endeavor for limitless learning in a collaboration and support with Desmos & Wolfram we strive to expand on our Math subjects by providing a more dynamic and simulated environment for all users whichever problem or level they may encounter.
+[Desmos](https://www.desmos.com/about) & [Wolfram](https://www.wolfram.com/company/#:~:text=About%20Wolfram&text=As%20a%20pioneer%20in%20computation,in%20today's%20and%20tomorrow's%20world.): In our endeavor for limitless learning in a collaboration and support with Desmos & Wolfram we strive to expand on our Math subjects by providing a more dynamic and simulated environment for all users whichever problem or level they may encounter.
 
 ## Strategy 
 Our goals for the next 3 to 5 years are:
