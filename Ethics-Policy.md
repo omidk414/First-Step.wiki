@@ -23,6 +23,6 @@
 |---|
 | <div align="center">![](https://github.com/omidk414/First-Step/blob/master/waters.png)  |
 | A PVK Professor of Arts and Sciences and the John L. Loeb Professor of Sociology at Harvard University. Her work has focused on the integration of immigrants and their children; the transition to adulthood for the children of immigrants; intergroup relations; the measurement and meaning of racial and ethnic identity; and the social, demographic, and psychological impact of natural disasters. |
-| Waters has an understanding of not only immigrant children, but also having them being incorporated within schools helps us with our research goals of making an intuitive user interface. As we expand into different countries and regions, she will help us find ways to better accommodate our educational materials with their learning systems. |
+| Waters has an understanding of not only immigrant children, but also having them being incorporated within schools helps us with our research goals of making an intuitive user interface. The most significant barrier to millions of immigrants and refugees is learning English. Limited English proficiency is an obstacle to fully integrate into life in the U.S. Some hardships faced are getting a good job, having educational options, helping your children succeed in school, and participating in civic life. As we expand into different countries and regions, she will help us find ways to better accommodate our educational materials with their learning systems. |
 
 
