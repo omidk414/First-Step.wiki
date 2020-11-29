@@ -38,4 +38,4 @@ We will measure the success of our product by:
 1. Having an active student base (approx. 50 users) a month.
 2. Comprehensive test that shows that the student retained the information from the course and was able to pass a educational standard percentile for funding by the state.
 
-We used a case study called "Khan Academy: Scaling and simplifying", which listed the issues that our competitor, Khan Academy, faced when they were starting up.  
+We used a case study called "[Khan Academy: Scaling and Simplifying ](https://cloud.google.com/customers/khan-academy)", which listed the issues that our competitor, Khan Academy, faced when they were starting up.  
