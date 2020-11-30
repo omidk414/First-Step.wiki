@@ -30,8 +30,8 @@ English: As we know English is a Global language in the aspects of Business. We 
 
 [Desmos](https://www.desmos.com/about) & [Wolfram](https://www.wolfram.com/company/#:~:text=About%20Wolfram&text=As%20a%20pioneer%20in%20computation,in%20today's%20and%20tomorrow's%20world.): In our endeavor for limitless learning in a collaboration and support with Desmos & Wolfram we strive to expand on our Math subjects by providing a more dynamic and simulated environment for all users whichever problem or level they may encounter.
 
-## Strategy 
-Our goals for the next 3 to 5 years are:
+## Strategy for the next 3 to 5 years
+
 1. Deciding on Gamification vs Games-based Learning as our approach to learning.
 2. If the best way to learn English would be Language Acquisition vs Language Learning.
 3. Addressing the approach to teaching Grammar
@@ -39,5 +39,21 @@ Our goals for the next 3 to 5 years are:
 We will measure the success of our product by:
 1. Having an active student base (approx. 50 users) a month.
 2. Comprehensive test that shows that the student retained the information from the course and was able to pass a educational standard percentile for funding by the state.
+
+* Year 1: 
++ Have 500 concurrent monthly subscribers paying $10.99 per month.
++  Estimated Revenue: $65,000
+
+* Year 2:
++ Have 1000 concurrent monthly subscribers paying $10.99 per month.
+
+* Year 3:
++ Have 2000 concurrent monthly subscribers paying $10.99 per month. 
+
+* Year 4:
++ Have 4500 concurrent monthly subscribers paying $10.99 per month. 
+
+* Year 5:  
++ Have 6000 concurrent monthly subscribers paying $10.99 per month.
 
 We used a case study called "[Khan Academy: Scaling and Simplifying ](https://cloud.google.com/customers/khan-academy)", which listed the issues that our competitor, Khan Academy, faced when they were starting up.  
