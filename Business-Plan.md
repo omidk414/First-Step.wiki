@@ -1,6 +1,6 @@
 ## Who We Are 
 
-We are an education technology company. Our purpose is to provide an accessible, qualitative, and online interactive educational experience that caters to all. Our service is an online video platform that is primarily used for learning. Our focus is on the English language at a beginners level. Our focus is giving back to disadvantaged communities by providing students with the necessary skills they need to not only succeed in their classes but to sustain their academic career and beyond. 
+We are an education technology company. Our purpose is to provide an accessible, qualitative, and online interactive educational experience that caters to all. Our service is an online video platform that is primarily used for learning the English language at a beginners level. Our focus is giving back to disadvantaged communities by providing students with the necessary skills they need to not only succeed in their classes but to sustain their academic career and beyond. 
 
 ## What is First-Step For?
 
