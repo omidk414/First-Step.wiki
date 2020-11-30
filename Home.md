@@ -1,4 +1,4 @@
-# <div align="center">[[https://github.com/omidk414/First-Step/blob/master/First-Step.png|alt=octocat]]
+<div align="center">[[https://github.com/omidk414/First-Step/blob/master/First-Step.png|alt=octocat]]
 
 ## _“Every fresh start takes a first step.”_</div>
 
