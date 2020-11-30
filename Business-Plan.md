@@ -15,7 +15,7 @@ We want to make sure that these lessons in English and beyond will be embedded i
 
 ## How Can The Startup Have An Impact?
 
-The impact this startup will have is taking the "first step" into an accessible online English learning environment. With our hands-on learning, users will be able to experiment with grammar and pronunciation by breaking words and sentences apart. By doing so, we can provide the world an answer to the global illiteracy epidemic.  
+The impact this startup will have is taking the "first step" into an accessible online English learning environment. With our hands-on learning, users will be able to experiment with grammar and pronunciation by breaking words and sentences apart.
 
 ## What Engages Our Passions?
 
