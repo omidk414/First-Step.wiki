@@ -40,20 +40,25 @@ We will measure the success of our product by:
 1. Having an active student base (approx. 50 users) a month.
 2. Comprehensive test that shows that the student retained the information from the course and was able to pass a educational standard percentile for funding by the state.
 
+We used a case study called "[Khan Academy: Scaling and Simplifying ](https://cloud.google.com/customers/khan-academy)", which listed the issues that our competitor, Khan Academy, faced when they were starting up. 
+ 
 ## Year 1: 
 + Have 500 concurrent monthly subscribers paying $10.99 per month.
 +  Estimated Revenue: $65,000
 
 ## Year 2:
-+ Have 1000 concurrent monthly subscribers paying $10.99 per month.
++ Have 1,000 concurrent monthly subscribers paying $10.99 per month.
++  Estimated Revenue: $130,000
 
-* Year 3:
-+ Have 2000 concurrent monthly subscribers paying $10.99 per month. 
+## Year 3:
++ Have 2,000 concurrent monthly subscribers paying $10.99 per month. 
++  Estimated Revenue: $260,000
 
-* Year 4:
-+ Have 4500 concurrent monthly subscribers paying $10.99 per month. 
+## Year 4:
++ Have 4,500 concurrent monthly subscribers paying $10.99 per month. 
++  Estimated Revenue: $590,000
 
-* Year 5:  
-+ Have 6000 concurrent monthly subscribers paying $10.99 per month.
+## Year 5:  
++ Have 7,000 concurrent monthly subscribers paying $10.99 per month.
++  Estimated Revenue: $920,000
 
-We used a case study called "[Khan Academy: Scaling and Simplifying ](https://cloud.google.com/customers/khan-academy)", which listed the issues that our competitor, Khan Academy, faced when they were starting up.  
