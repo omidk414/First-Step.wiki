@@ -37,7 +37,7 @@ English: As we know English is a Global language in the aspects of Business. We 
 3. Addressing the approach to teaching Grammar
 
 We will measure the success of our product by:
-1. Having an active student base (approx. 50 users) a month.
+1. Having an active student base (approx. 50 users) a month when we start out.
 2. Comprehensive test that shows that the student retained the information from the course and was able to pass a educational standard percentile for funding by the state.
 
 We used a case study called "[Khan Academy: Scaling and Simplifying ](https://cloud.google.com/customers/khan-academy)", which listed the issues that our competitor, Khan Academy, faced when they were starting up. 
