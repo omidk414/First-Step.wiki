@@ -40,11 +40,11 @@ We will measure the success of our product by:
 1. Having an active student base (approx. 50 users) a month.
 2. Comprehensive test that shows that the student retained the information from the course and was able to pass a educational standard percentile for funding by the state.
 
-* Year 1: 
+## Year 1: 
 + Have 500 concurrent monthly subscribers paying $10.99 per month.
 +  Estimated Revenue: $65,000
 
-* Year 2:
+## Year 2:
 + Have 1000 concurrent monthly subscribers paying $10.99 per month.
 
 * Year 3:
