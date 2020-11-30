@@ -15,4 +15,4 @@
 
 ## Priorities 
 The experiment we will conduct first is deciding our learning approach. 
-The game would fit in with current themes that are viewed on TV or online that kids would find entertaining. We feel that it would be best to test our material with a practice test in order to understand whether our users are truly understanding what we have to offer. 
+The game would fit in with current themes that are viewed on TV or online that kids would find entertaining. We feel that it would be best to test our material with a practice test in order to understand whether our users are truly understanding what we have to offer. Overall, we want to be able to keep our users subscribed and have them fully enjoy the services we have to offer. 
